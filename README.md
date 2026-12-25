@@ -1,6 +1,26 @@
-## Hi there 👋
+# Hi there, I'm Edward Miao 👋
 
-## About Me
-Hi! I’m Edward Miao, currently a freshman in the Upper School at **Charlotte Latin School**.
+I'm a freshman in the Upper School at **Charlotte Latin School**. I enjoy building things, solving problems with code, and learning how the natural world ticks.
 
-When I’m not swimming laps, playing tennis, practicing **piano**, or playing **chess**, you’ll usually find me coding in my favorite language, **Python**, creating fun **Scratch** programs for myself and others to enjoy, building **LEGO robots**, experimenting with **3D printing**, or lighting up LEDs with **Arduino**. I also love diving into **biology**—I enjoy building things, solving problems with code, and learning how the natural world ticks.
+🌐 **Website:** [edwardmiao.com](https://edwardmiao.com)
+
+## 💻 Coding
+
+- **Python**: my favorite language
+- **Scratch**: fun programs for myself and others to enjoy
+
+## 🔧 Making
+
+- **LEGO robots**: designing and building
+- **3D printing**: experimenting with new prints
+- **Arduino**: lighting up LEDs
+
+## 🔬 Science
+
+- **Biology**: exploring how living things work
+
+## 🎯 Outside of Tech
+
+- **Sports**: swimming and tennis
+- **Music**: piano
+- **Games**: chess
